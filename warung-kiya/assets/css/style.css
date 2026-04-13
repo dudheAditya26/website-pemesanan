@@ -1,0 +1,27 @@
+
+/* Menambahkan warna hijau pada item dropdown saat di hover */
+.nav-item .dropdown-menu .dropdown-item:hover {
+    background-color: #297a3c !important;
+    color: white !important;
+}
+
+/* Mengubah warna background untuk elemen aktif di nav-pills menjadi hijau */
+.nav-pills .nav-link.active {
+    background-color: #198754; /* Warna hijau untuk elemen yang aktif */
+    color: white; /* Mengubah warna teks menjadi putih untuk kontras */
+}
+
+.image-container {
+    margin-bottom: 20px; /* Memberikan jarak di bawah gambar agar terpisah dengan teks */
+    align-items: center;
+    gap: 20px;
+}
+
+.menu-title {
+    margin-left: 20px; /* Memberikan jarak kiri pada teks */
+}
+
+
+
+
+
